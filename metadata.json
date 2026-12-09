@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi Air Purifier 4 Compact — 3D Bedroom Digital Twin",
+  "description": "Interactive 3D low-poly isometric digital twin of a 3x4m smart bedroom with real-time Xiaomi Smart Air Purifier 4 Compact (AC-M18-SC) monitoring, airflow particle simulation, and IoT control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
